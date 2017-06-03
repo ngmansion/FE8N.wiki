@@ -1,4 +1,4 @@
-[パッチ](https://github.com/ngmansion/FE8N/releases/download/20170603(2)/FE8N.bps)
+[パッチ](https://github.com/ngmansion/FE8N/releases/download/20170603(3)/FE8N.bps)
 
  [改造法の解説](http://wp.me/p5MjVV-Z8)  
  
