@@ -103,8 +103,8 @@ HPの上限は、クラスHP上限を参照します
 * FE8 Free Range(未利用)
 * [状態異常剣パッチ](https://github.com/ngmansion/FE8/tree/master/SS)
 * [FE8変身拡張パッチEA](https://github.com/ngmansion/FE8/tree/master/TransformEA)
-* 3分岐CCパッチ
-* Exceed the Portrait Hackbox
+* [3分岐CCパッチ](https://github.com/ngmansion/FE8/tree/master/ThreeGreens)
+* [Exceed the Portrait Hackbo](http://ngmansion.webcrow.jp/wp/2016/11/07/%e9%a1%94%e7%94%bb%e5%83%8f%e3%82%92%e5%a4%89%e6%8f%9b%e3%81%99%e3%82%8b/#i-5)
 * [Circles Spell Animation Engine](https://github.com/ngmansion/FE8/tree/master/Spell%20Animations)
 
 ### アニメ
