@@ -1,4 +1,4 @@
-[パッチ](https://github.com/ngmansion/FE8N/releases/)
+[パッチ](https://github.com/ngmansion/FE8N/releases/)と[推奨パッチツール](https://www.romhacking.net/utilities/1040/)
 
  [改造法の解説](http://wp.me/p5MjVV-Z8)  
  
