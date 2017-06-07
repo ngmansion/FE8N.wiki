@@ -107,7 +107,7 @@ HPの上限は、クラスHP上限を参照します
 * [Exceed the Portrait Hackbox](http://ngmansion.webcrow.jp/wp/2016/11/07/%e9%a1%94%e7%94%bb%e5%83%8f%e3%82%92%e5%a4%89%e6%8f%9b%e3%81%99%e3%82%8b/#i-5)
 * [Circles Spell Animation Engine](https://github.com/ngmansion/FE8/tree/master/Spell%20Animations)
 
-（まほーパッチは一旦外しているので、利用したい人はまた当て直してください**当て直しの場合、サンプル用の書き換えがかなり邪魔な点に注意しましょう**）
+（まほーパッチは一旦外しているので、利用したい人はまた当て直してください**当て直しの場合、元データと競合しないように気をつけましょう(特にサンプル用の書き換え)**）
 
 ### アニメ
 * パラディン杖男女
