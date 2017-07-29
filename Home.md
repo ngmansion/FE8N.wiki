@@ -4,6 +4,9 @@
  
  [ユーザーフォーラム](http://ngmansion.webcrow.jp/wp/forums/forum/fe8n_userforum/)
 
+## スクリーンショット
+![](http://i.imgur.com/zdCqoig.png)
+
 # 変更メモ
 ## ステータス
 HPの上限は、クラスHP上限を参照します  
