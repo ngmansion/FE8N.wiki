@@ -5,7 +5,7 @@
  [ユーザーフォーラム](http://ngmansion.webcrow.jp/wp/forums/forum/fe8n_userforum/)
 
 ## スクリーンショット
-![](http://i.imgur.com/LeyZmyd.png)![](http://i.imgur.com/zdCqoig.png)
+![](http://i.imgur.com/a8WTBN8.png)![](http://i.imgur.com/LeyZmyd.png)![](http://i.imgur.com/zdCqoig.png)
 
 # 変更メモ
 ## ステータス
