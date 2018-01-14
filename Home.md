@@ -82,63 +82,6 @@ HPの上限は、クラスHP上限を参照します
 
 #### エフラム編の後半の敵をちょっと変えた
 
-## 武器変化
-杖は他の武器レベルSと両立が可能です
-
-* 僧侶シスター(+光)
-* 魔道士(+光)
-* シャーマン(+理)
-* サマナー(-杖)
-* マージナイト(-杖 +光)
-* パラディン(+杖C)
-* ファルコンナイト(+杖E +剣D)
-* ウォーリア(弓レベルC)
-* ローグ(+杖C)
-
-## 追加データ
-### パッチ系(一部)
-* 16 tracks/12 sounds patch
-* Native Instrument Map
-* Drum Fix(修正版)
-* sound_mixer
-* コマンド01ハック(未利用)
-* コマンド48ハック(未利用)
-* FE8 Free Range(未利用)
-* [状態異常剣パッチ](https://github.com/ngmansion/FE8/tree/master/SS)
-* [FE8変身拡張パッチEA](https://github.com/ngmansion/FE8/tree/master/TransformEA)
-* [3分岐CCパッチ](https://github.com/ngmansion/FE8/tree/master/ThreeGreens)
-* [Exceed the Portrait Hackbox](http://ngmansion.webcrow.jp/wp/2016/11/07/%e9%a1%94%e7%94%bb%e5%83%8f%e3%82%92%e5%a4%89%e6%8f%9b%e3%81%99%e3%82%8b/#i-5)
-* [Circles Spell Animation Engine](https://github.com/ngmansion/FE8/tree/master/Spell%20Animations)
-
-（まほーパッチは一旦外しているので、利用したい人はまた当て直してください**当て直しの場合、元データと競合しないように気をつけましょう(特にサンプル用の書き換え)**）
-
-### アニメ
-* パラディン杖男女
-* アサシン弓
-* ラガルトアサシン剣弓
-* 新ジェネラル斧
-* 新バーサーカー
-* ファルコンナイト杖（デフォルトパレットが自軍のみ）
-* ドラゴンマスター斧
-* ローグ杖
-* アーマーナイト剣
-* アーマーナイト斧
-* ファルコンナイトPaledit
-* ドラゴンマスターPaledit
-* ワイバーンナイトPaledit
-* ローグPaledit
-
-### 楽器
-* チューバ(FE7)
-* マリンバ(FE7)
-* オーケストラヒット(FE6)
-* エレキギター(FE7)
-
-### MIDI
-* 新紋章より「決起のとき」(100)
-
-### 魔法
-* 入れてない
 
 ## スキル
 [奥義]は武器レベルSが発動条件  
@@ -147,7 +90,7 @@ HPの上限は、クラスHP上限を参照します
 ![](https://i.imgur.com/Zayis1s.png)
 FEBuilderでつけ外してできます。条件なしのスキル・上級時に習得するスキル・敵or友軍時にのみ発揮するスキルが設定できます。
 
-https://github.com/ngmansion/FE8N/blob/master/Engine%20Hacks/_N/_Skills/_common/skill_definitions.event
+https://github.com/ngmansion/FE8N/blob/master/Engine%20Hacks/_N/_Skills/_common/skill_definitions.event  
 スキルIDを確認し、入力して下さい。10進数と16進数を間違えないようにしましょう。
 ### 兵種スキルor武器スキルのつけ外し
 ![](https://i.imgur.com/Yb9KKOr.png)
@@ -161,8 +104,6 @@ cancel_list:
 末尾の0を忘れないで下さい。これでEAを実行すれば、キャンセルがドラゴンマスターに付きます。
 
 同じ要領で武器IDにもスキルをつけられます。Wとついている方が、武器スキルです。無い場合は付けられません。武器スキルに対応しているスキルは少ないです。
-
-
 
 ##### 見た目だけのスキルアイコン設定
 効果が一切ない、表示だけのアイコンを設定できます。
@@ -230,6 +171,66 @@ WEAPON.bin
   * 魔法攻撃に対して発動しない
   * 技％でダメージ半減
   * ノーダメージに対しては発動しない
+
+
+## 武器変化
+杖は他の武器レベルSと両立が可能です
+
+* 僧侶シスター(+光)
+* 魔道士(+光)
+* シャーマン(+理)
+* サマナー(-杖)
+* マージナイト(-杖 +光)
+* パラディン(+杖C)
+* ファルコンナイト(+杖E +剣D)
+* ウォーリア(弓レベルC)
+* ローグ(+杖C)
+
+## 追加データ
+### パッチ系(一部)
+* 16 tracks/12 sounds patch
+* Native Instrument Map
+* Drum Fix(修正版)
+* sound_mixer
+* コマンド01ハック(未利用)
+* コマンド48ハック(未利用)
+* FE8 Free Range(未利用)
+* [状態異常剣パッチ](https://github.com/ngmansion/FE8/tree/master/SS)
+* [FE8変身拡張パッチEA](https://github.com/ngmansion/FE8/tree/master/TransformEA)
+* [3分岐CCパッチ](https://github.com/ngmansion/FE8/tree/master/ThreeGreens)
+* [Exceed the Portrait Hackbox](http://ngmansion.webcrow.jp/wp/2016/11/07/%e9%a1%94%e7%94%bb%e5%83%8f%e3%82%92%e5%a4%89%e6%8f%9b%e3%81%99%e3%82%8b/#i-5)
+* [Circles Spell Animation Engine](https://github.com/ngmansion/FE8/tree/master/Spell%20Animations)
+
+（まほーパッチは一旦外しているので、利用したい人はまた当て直してください**当て直しの場合、元データと競合しないように気をつけましょう(特にサンプル用の書き換え)**）
+
+### アニメ
+* パラディン杖男女
+* アサシン弓
+* ラガルトアサシン剣弓
+* 新ジェネラル斧
+* 新バーサーカー
+* ファルコンナイト杖（デフォルトパレットが自軍のみ）
+* ドラゴンマスター斧
+* ローグ杖
+* アーマーナイト剣
+* アーマーナイト斧
+* ファルコンナイトPaledit
+* ドラゴンマスターPaledit
+* ワイバーンナイトPaledit
+* ローグPaledit
+
+### 楽器
+* チューバ(FE7)
+* マリンバ(FE7)
+* オーケストラヒット(FE6)
+* エレキギター(FE7)
+
+### MIDI
+* 新紋章より「決起のとき」(100)
+
+### 魔法
+* 入れてない
+
 
 ## 空き領域マッピング
 
