@@ -88,7 +88,7 @@ HPの上限は、クラスHP上限を参照します
 ![](https://i.imgur.com/Zayis1s.png)
 FEBuilderでつけ外してできます。条件なしのスキル・上級時に習得するスキル・敵or友軍時にのみ発揮するスキルが設定できます。
 
-https://github.com/ngmansion/FE8N/blob/master/Engine%20Hacks/_N/_Skills/_common/skill_definitions.event  
+https://github.com/ngmansion/FE8N/blob/master/Engine%20Hacks/_N/_Skills/skill_definitions.event  
 スキルIDを確認し、入力して下さい。10進数と16進数を間違えないようにしましょう。
 ### 兵種スキルor武器スキルのつけ外し
 ![](https://i.imgur.com/Yb9KKOr.png)
@@ -105,7 +105,7 @@ cancel_list:
 
 ##### 見た目だけのスキルアイコン設定
 効果が一切ない、表示だけのアイコンを設定できます。
-"Engine Hacks\Skills\UNIT.bin"  
+"\_Skills\_common\UNIT.bin"  
 ユニットIDに対してアイコンを指定します  
 ABILITY.bin  
 踊る、盗むなどの設定に対してアイコンを指定します  
