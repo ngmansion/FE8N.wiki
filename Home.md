@@ -209,6 +209,16 @@ EFB2E0～
 NativeInstrumentMap  
 その他諸々　EA指定のメイン使用領域
 
+
+WORK_MEMORY
+0203AB18 transpoter
+
+0203ACA8 battle 24
+
+0203AD08 sol 24
+
+0203AD68 transform
+
 ```
 
 [Credit]  
