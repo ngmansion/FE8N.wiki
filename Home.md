@@ -5,8 +5,7 @@
  [ユーザーフォーラム](http://ngmansion.webcrow.jp/wp/forums/forum/fe8n_userforum/)
 
 ## スクリーンショット
-![安心安全のUI](http://i.imgur.com/a8WTBN8.png)![トライアングルが出しやすい](http://i.imgur.com/LeyZmyd.png)![スキル搭載](http://i.imgur.com/zdCqoig.png)![魔物は稀にスキルの書を持っている](https://i.imgur.com/ngIfquE.png)
-
+![安心安全のUI](http://i.imgur.com/a8WTBN8.png)![トライアングルが出しやすい](http://i.imgur.com/LeyZmyd.png)![スキル搭載](http://i.imgur.com/zdCqoig.png)
 # 変更メモ
 
 ## スキル
@@ -107,7 +106,7 @@ HPの上限は、クラスHP上限を参照します
  * マスターロード
 
 #### 武器
- * 光魔法は魔物に2倍特効（なおイーヴァルディ3倍）  
+ * 特効は常に3倍
  * レイピアの騎馬系特効を修正（タルヴォスとかにも効きます）  
  * 遠距離魔法が軽量弱威力化(イクリプスは相対的に強化)  
  * ルナ > ルイン  
@@ -132,7 +131,7 @@ HPの上限は、クラスHP上限を参照します
 
 #### エフラム編の後半の敵をちょっと変えた
 
-
+![魔物は稀にスキルの書を持っている](https://i.imgur.com/ngIfquE.png)
 
 ## 武器変化
 杖は他の武器レベルSと両立が可能です
