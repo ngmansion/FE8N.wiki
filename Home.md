@@ -5,8 +5,8 @@
  [ユーザーフォーラム](http://ngmansion.webcrow.jp/wp/forums/forum/fe8n_userforum/)
 
 ## スクリーンショット
-![安心安全のUI](http://i.imgur.com/a8WTBN8.png)
-![トライアングルが出しやすい](http://i.imgur.com/LeyZmyd.png)
+![安心安全のUI](http://i.imgur.com/a8WTBN8.png)  
+![トライアングルが出しやすい](http://i.imgur.com/LeyZmyd.png)  
 ![スキル搭載](http://i.imgur.com/zdCqoig.png)
 # 変更メモ
 
