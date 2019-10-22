@@ -5,7 +5,10 @@
 ## スクリーンショット
 ![安心安全のUI](https://i.imgur.com/a8WTBN8.png)  ![トライアングルが出しやすい](https://i.imgur.com/LeyZmyd.png)  ![スキル搭載](https://i.imgur.com/DS9yIvJ.png)
 
-## システム
+## 概要
+ * ストーリー、マップ、キャラクター、いずれも変わっていません。今後も変えません
+
+## システム紹介
 
 #### オートセーブ切り換え
 ![](https://i.imgur.com/npMxkrf.png)
