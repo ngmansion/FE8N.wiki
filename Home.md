@@ -26,6 +26,9 @@
 
 ![](https://i.imgur.com/RRPP0wq.png)
 
+#### 戦技
+[戦技ページ](https://github.com/ngmansion/FE8N/wiki/%E6%88%A6%E6%8A%80)
+
 #### オートセーブ切り換え
 ![](https://i.imgur.com/npMxkrf.png)
  * 毎ターンにすれば、敵軍ターン中にリセットする事で、直前の自軍ターンに戻せる
