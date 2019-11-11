@@ -1,4 +1,4 @@
- [bpsパッチ](https://github.com/ngmansion/FE8N/releases/)と[推奨パッチツール](https://www.romhacking.net/utilities/1040/)
+ [bpsパッチ](https://github.com/ngmansion/FE8N/releases/)と[パッチツール](https://hack64.net/tools/patcher.php)
  
  [ユーザーフォーラム](http://ngmansion.webcrow.jp/wp/forums/forum/fe8n_userforum/)
 
