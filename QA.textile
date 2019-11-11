@@ -1,8 +1,7 @@
-
 <details><summary>**武器レベル習得スキルを変えたい**</summary>
 以下のファイルを編集することで変えられます
 <\Engine Hacks\_N\_Skills\_common\checkSkill\>
 ・WP_LV_SKL_TABLE.txt
 
-開けば大体分かると思います。
+この開けば大体分かると思います。
 </details>
