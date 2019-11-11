@@ -5,3 +5,12 @@ Engine Hacks／_N／_Skills／_common／checkSkill／
 
 ファイルを開けば大体分かると思います。
 </details>
+
+<details><summary>**戦技の基礎ボーナスを除きたい**</summary>
+以下のファイルを編集することで変えられます
+Engine Hacks／_N／_Skills／battle／
+・config.txt
+
+”SunderList_unit”で、習得しているユニットIDが指定できるので、
+誰も習得していない状態にすればokです。
+</details>
