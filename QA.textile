@@ -11,6 +11,7 @@ Engine Hacks／_N／_Skills／_common／checkSkill／
 Engine Hacks／_N／_Skills／battle／
 ・config.txt
 
-”SunderList_unit”で、習得しているユニットIDが指定できるので、
+”SunderList_unit”で、習得しているユニットIDが指定できます。
+デフォルトでは味方ユニット全員が習得しているので、
 誰も習得していない状態にすればokです。
 </details>
