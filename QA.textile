@@ -3,5 +3,5 @@
 Engine Hacks／_N／_Skills／_common／checkSkill／
 ・WP_LV_SKL_TABLE.txt
 
-この開けば大体分かると思います。
+ファイルを開けば大体分かると思います。
 </details>
