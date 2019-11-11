@@ -1,10 +1,3 @@
-{{collapse
 
-something
-something
-something
-
-}}
-
-<details><summary>過去の変更一覧（クリックすると展開されます）</summary>
+<details><summary>武器レベル習得スキルを変えたい</summary>
 </details>
