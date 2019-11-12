@@ -1,3 +1,18 @@
+<details><summary>**杖と魔法を修復されたくない**summary>
+以下のファイルを編集することで変えられます
+／
+・EA.event
+
+ファイルを開いて、中にある
+#define REPAIR_SYSTEM
+をコメントアウトすればOKです。
+
+…ちなみにコメントアウトとは、
+// #define REPAIR_SYSTEM
+みたいに、行の先頭にスラッシュを2本つける事である。と覚えておけば十分です。
+
+</details>
+
 <details><summary>**武器レベル習得スキルを変えたい**</summary>
 以下のファイルを編集することで変えられます
 Engine Hacks／_N／_Skills／_common／checkSkill／
