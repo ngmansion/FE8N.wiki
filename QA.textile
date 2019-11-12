@@ -1,4 +1,4 @@
-<details><summary>**杖と魔法を修復されたくない**summary>
+<details><summary>**杖と魔法を修復されたくない**</summary>
 以下のファイルを編集することで変えられます
 ／
 ・EA.event
