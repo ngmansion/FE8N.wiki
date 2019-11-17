@@ -100,9 +100,11 @@ WORK_MEMORY
 
 0203ACA8 transform
 
-0203ACAC sol u8 * 24
+0203ACAC- sol u8 * 24
 
-0203AD0C battle u8 * 25
+0203AD0C- battle u8 * 25
+
+0203AD70- free
 
 0203AE40 skill animation u8
 
