@@ -1,4 +1,4 @@
-<details><summary>**特効武器の威力を設定したい**</summary>
+<details><summary>**特効武器の威力倍率を設定したい**</summary>
 下記の部分を編集し、設定してください。
 0 = 3倍
 1 = 1倍
