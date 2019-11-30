@@ -22,9 +22,9 @@
 なので、3番目の0を置き換えます。
 
 ④以上。同じ要領で大体のスキルは設定できます
-
 </details>
 
+<details><summary>**アイテムやクラスに自由にスキルをつけたい**</summary>
 以下のファイルを編集することで変えられます
 Engine Hacks／_N／CCCleaner／manual／
 ・config.txt
