@@ -24,14 +24,6 @@
 ④以上。同じ要領で大体のスキルは設定できます
 </details>
 
-<details><summary>**アイテムやクラスに自由にスキルをつけたい**</summary>
-以下のファイルを編集することで変えられます
-Engine Hacks／_N／CCCleaner／manual／
-・config.txt
-MAX_MANUAL_SKILL_NUMの数字を減らすことで可能です。
-
-</details>
-
 <details><summary>**スキルの書を使える回数を制限したい**</summary>
 以下のファイルを編集することで変えられます
 Engine Hacks／_N／CCCleaner／manual／
