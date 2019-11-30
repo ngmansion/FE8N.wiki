@@ -1,3 +1,37 @@
+<details><summary>**アイテムやクラスに自由にスキルをつけたい**</summary>
+大体のスキルは、クラスにも装備にもアイテムにもつけられます。
+数が多すぎるので、私がサボって追加していないだけです。
+各々で追加してください。
+
+例：獅子奮迅をてつの剣の武器スキルにする
+
+①獅子奮迅を設定したい武器IDを含んだリストを作成する
+!https://i.imgur.com/r5N9kbz.png!
+
+②獅子奮迅のスキルIDを確認する
+!https://i.imgur.com/WrZx5yN.png!
+
+③獅子奮迅のID(46)の武器リストに、作ったリストを設定する
+!https://i.imgur.com/K245t2b.png!
+
+左から順に、
+・ユニットリスト
+・兵種リスト
+・装備武器リスト
+・アイテムリスト
+なので、3番目の0を置き換えます。
+
+④以上。同じ要領で大体のスキルは設定できます
+
+</details>
+
+以下のファイルを編集することで変えられます
+Engine Hacks／_N／CCCleaner／manual／
+・config.txt
+MAX_MANUAL_SKILL_NUMの数字を減らすことで可能です。
+
+</details>
+
 <details><summary>**スキルの書を使える回数を制限したい**</summary>
 以下のファイルを編集することで変えられます
 Engine Hacks／_N／CCCleaner／manual／
