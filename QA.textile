@@ -5,7 +5,7 @@
 
 例：獅子奮迅をてつの剣の武器スキルにする
 
-①獅子奮迅を設定したい武器IDを含んだリストを作成する
+①獅子奮迅を設定したいてつの剣ID($01)を含んだリストを作成する
 ＜Engine Hacks／_N／_Skills／＞
 ・config_skill.txt
 !https://i.imgur.com/r5N9kbz.png!
