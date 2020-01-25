@@ -109,9 +109,7 @@ WORK_MEMORY
 0203AE40 skill animation u8
 0203AE50- ex_skill work_mem 176バイト
 
-0203AF00- skillcache
 
-
-0203B400- free
+0203AF00- free
 
 ```
