@@ -112,9 +112,10 @@
 
 * circleseverywhere – HP Bar, NIMap(FE8), Pair up, Talk Fix, and more  
 * Agro – 16 tracks/12 sounds patch  
-* icecube – Free Range patch  
-* Nintenlord – NoEasyMode  
+* icecube – Free Range patch
+* Tequila - FE8-Battle Stats with Anims Off
 * laqieer - Exceed the Portrait Hackbox
+* Nintenlord – NoEasyMode  
 * The Blind Archer – Hawkzerker, Wyvern Lord with Axe, General with Axe, Knight w/ Swords, Knight w/ Axes, Black Beauty Falcoknight  
 * shadowofchaos – Falcoknight w/ Staves  
 * Feaw – Wyvernlordpaledit, Wyvernknpaledit, Rogue Recolor, Legault Recolor
