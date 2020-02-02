@@ -3,7 +3,7 @@
  [バグ報告・要望等](https://github.com/issues)
 
 ## スクリーンショット
-![安心安全のUI](https://i.imgur.com/a8WTBN8.png)  ![トライアングルが出しやすい](https://i.imgur.com/LeyZmyd.png)  ![スキル搭載](https://i.imgur.com/DS9yIvJ.png) ![戦技システム](https://i.imgur.com/5zjt19R.png)
+![安心安全のUI](https://i.imgur.com/a8WTBN8.png)  ![トライアングルが出しやすい](https://i.imgur.com/LeyZmyd.png)  ![スキル搭載](https://i.imgur.com/DS9yIvJ.png) ![戦技システム](https://i.imgur.com/U6TsSkC.png)
 
 ## 概要
  * ストーリー、マップ、キャラクター、いずれも変わっていません。
