@@ -1,3 +1,9 @@
+<details><summary>**ステータス画面の武器レベルのRボタン説明文ID**</summary>
+Engine Hacks／_N／Attribute／EA.txt
+の9行目です。
+
+</details>
+
 <details><summary>**スキルの書を使える回数を制限したい**</summary>
 以下のファイルを編集することで変えられます
 Engine Hacks／_N／CCCleaner／manual／
