@@ -31,21 +31,3 @@ MAX_MANUAL_SKILL_NUMの数字を減らすことで可能です。
 3 = 使い切っても消滅せず、章終了時に使用回数が全快する
 !https://i.imgur.com/khC6I8O.png!
 </details>
-
-<details><summary>**武器レベル習得スキルを変えたい**</summary>
-以下のファイルを編集することで変えられます
-Engine Hacks／_N／_Skills／_common／checkSkill／
-・WP_LV_SKL_TABLE.txt
-
-ファイルを開けば大体分かると思います。
-</details>
-
-<details><summary>**戦技の基礎ボーナスを除きたい**</summary>
-以下のファイルを編集することで変えられます
-Engine Hacks／_N／_Skills／battle／
-・config.txt
-
-”SunderList_unit”で、習得しているユニットIDが指定できます。
-デフォルトでは味方ユニット全員が習得しているので、
-誰も習得していない状態にすればokです。
-</details>
