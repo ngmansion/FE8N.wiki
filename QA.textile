@@ -2,6 +2,9 @@
 Engine Hacks／_N／Attribute／EA.txt
 の9行目です。
 
+もしくは
+magic／layout／Attribute／EA.txt
+の10行目です。
 </details>
 
 <details><summary>**スキルの書を使える回数を制限したい**</summary>
