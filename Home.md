@@ -1,6 +1,6 @@
  [bpsパッチ](https://github.com/ngmansion/FE8N/releases/)と[パッチツール](https://hack64.net/tools/patcher.php)
  
- [バグ報告・要望等](https://github.com/issues)
+ [バグ報告・要望等](https://github.com/ngmansion/FE8N/issues)
 
 ## スクリーンショット
 ![安心安全のUI](https://i.imgur.com/a8WTBN8.png)  ![トライアングルが出しやすい](https://i.imgur.com/LeyZmyd.png)  ![スキル搭載](https://i.imgur.com/DS9yIvJ.png) ![戦技システム](https://i.imgur.com/U6TsSkC.png)
