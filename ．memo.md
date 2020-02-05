@@ -109,7 +109,8 @@ WORK_MEMORY
 0203AE40 skill animation u8
 0203AE50- ex_skill work_mem 176バイト
 
+0203AF00 - CombatSelector
 
-0203AF00- free
+0203B000 - free
 
 ```
