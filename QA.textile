@@ -1,3 +1,19 @@
+<details><summary>**スキルIDを入れ替えたい**</summary>
+①
+Engine Hacks／_N／_Skills／EA.txt
+skill_definitions.event
+で指定されたIDを入れ替える
+②
+Engine Hacks／_N／_Skills／config／
+の中身を入れ替える(ラベルは変えない)
+③
+Mugs and Graphics／
+Skill_Icon.gba
+のアイコン位置を入れ替える
+④
+ユニット設定で習得させている場合は、それも変える
+</details>
+
 <details><summary>**ステータス画面の武器レベルのRボタン説明文ID**</summary>
 Engine Hacks／_N／Attribute／EA.txt
 の9行目です。
