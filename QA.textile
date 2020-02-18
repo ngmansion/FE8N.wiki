@@ -1,17 +1,17 @@
-<details><summary>**スキルIDを入れ替えたい**</summary>
+<details><summary>**スキル書にできるスキルを変えたい**</summary>
+※前提 大盾のスキル書は最初から作ってある状態
+
+例：大盾のスキル書を太陽のスキル書に変える
 ①
-Engine Hacks／_N／_Skills／EA.txt
-skill_definitions.event
-で指定されたIDを入れ替える
+Engine Hacks／_N／_Skills／_common／SkillBook／
+_config.txt
+を変更することで変えられる
 ②
-Engine Hacks／_N／_Skills／config／
-の中身を入れ替える(ラベルは変えない)
+左が変更前　右が変更後
+!https://i.imgur.com/iqsmSoc.png!
+このように、大盾のIDだった部分を太陽のIDに変える
 ③
-Mugs and Graphics／
-Skill_Icon.gba
-のアイコン位置を入れ替える
-④
-ユニット設定で習得させている場合は、それも変える
+終わり
 </details>
 
 <details><summary>**ステータス画面の武器レベルのRボタン説明文ID**</summary>
