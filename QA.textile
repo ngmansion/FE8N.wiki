@@ -25,8 +25,8 @@ magic／layout／Attribute／EA.txt
 
 <details><summary>**スキルの書を使える回数を制限したい**</summary>
 以下のファイルを編集することで変えられます
-Engine Hacks／_N／CCCleaner／manual／
-・config.txt
+Engine Hacks／_N／_Skills／_common／SkillBook／
+・_config.txt
 MAX_MANUAL_SKILL_NUMの数字を減らすことで可能です。
 
 </details>
