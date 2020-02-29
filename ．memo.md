@@ -111,6 +111,8 @@ WORK_MEMORY
 
 0203AF00 - CombatSelector
 
-0203B000 - free
+0203B000 - danger cache
+
+0203B100 - free
 
 ```
