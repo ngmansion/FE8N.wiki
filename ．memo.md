@@ -112,6 +112,8 @@ WORK_MEMORY
 0203AF00 - CombatSelector
 
 0203B000 - danger cache
++0xd0 = UnitWindow
++0xd4 = FatigueFlag
 
 0203B100 - free
 
