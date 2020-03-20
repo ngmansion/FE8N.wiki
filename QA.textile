@@ -9,18 +9,18 @@ Engine Hacks／_N／_Skills／config／
 skill_037.txt
 を開く。
 
-COMPLEX_SKILL_037:
-   BYTE $38 $00 0 
-のように変える。
+左が変更前　右が変更後
+!https://i.imgur.com/Qq9l0tA.png!
+画像のように、変えれば0x38への付与が完了
 
 ②金剛の一撃の効果を0x38に付与する
 Engine Hacks／_N／_Skills／config／
 skill_038.txt
 を開く。
 
-COMPLEX_SKILL_038:
-   BYTE $38 $00 0 
-のように変える。
+左が変更前　右が変更後
+!https://i.imgur.com/DJM6q9H.png!
+画像のように、変えれば0x38への付与が完了
 
 ③
 終わり
