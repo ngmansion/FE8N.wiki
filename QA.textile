@@ -1,3 +1,31 @@
+<details><summary>**複合スキルを作りたい**</summary>
+例：鬼神金剛の一撃
+
+スキルID 0x38～0x3Fが自由枠です。
+本例では0x38を鬼神金剛の一撃にします
+①鬼神の一撃の効果を0x38に付与する
+Engine Hacks／_N／_Skills／config／
+skill_037.txt
+を開く。
+
+COMPLEX_SKILL_037:
+   BYTE $38 $00 0 
+のように変える。
+
+②金剛の一撃の効果を0x38に付与する
+Engine Hacks／_N／_Skills／config／
+skill_038.txt
+を開く。
+
+COMPLEX_SKILL_038:
+   BYTE $38 $00 0 
+のように変える。
+
+③
+終わり
+スキルID56(0x38)が鬼神金剛の一撃の効果になりました。
+</details>
+
 <details><summary>**スキル書にできるスキルを変えたい**</summary>
 ※前提 大盾のスキル書は最初から作ってある状態
 
