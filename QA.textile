@@ -5,7 +5,7 @@
 スキルIDは0x38～0x3Fが自由枠です。
 本例では0x38を鬼神金剛の一撃にします
 
-①鬼神の一撃の効果を0x38に付与する
+①「鬼神の一撃」効果を0x38に付与する
 Engine Hacks／_N／_Skills／config／
 skill_037.txt
 を開く。
@@ -14,7 +14,7 @@ skill_037.txt
 !https://i.imgur.com/Qq9l0tA.png!
 画像のように、変えれば0x38への付与が完了
 
-②金剛の一撃の効果を0x38に付与する
+②「金剛の一撃」効果を0x38に付与する
 Engine Hacks／_N／_Skills／config／
 skill_038.txt
 を開く。
@@ -25,7 +25,7 @@ skill_038.txt
 
 ③
 終わり
-スキルID56(0x38)が鬼神金剛の一撃になりました。
+スキルID56(0x38)が「鬼神金剛の一撃」になりました。
 </details>
 
 <details><summary>**スキル書にできるスキルを変えたい**</summary>
