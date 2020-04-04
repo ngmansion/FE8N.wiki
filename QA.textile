@@ -1,5 +1,5 @@
 <details><summary>**武器レベルS時のボーナスを変える**</summary>
-Engine Hacks／_N／_calcN／weapon_bonusN／
+Engine Hacks／_N／_calcN／weapon_bonus／
 _config.txt
 を変更することで変えられる
 </details>
