@@ -1,3 +1,7 @@
+<details><summary>**遠距離反撃武器を作る**</summary>
+"こちら":https://raw.githubusercontent.com/ngmansion/FE8N/master/Engine%20Hacks/_N/_Skills/nagi/README.txt
+</details>
+
 <details><summary>**複合スキルを作りたい**</summary>
 ※混乱しない為には、10進数と16進数が理解が必要です
 
