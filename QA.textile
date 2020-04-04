@@ -1,3 +1,7 @@
+<details><summary>**レベル21で自動習得するスキルを設定する**</summary>
+!https://i.imgur.com/ojJrSTf.png!
+</details>
+
 <details><summary>**遠距離反撃武器を作る**</summary>
 "こちら":https://raw.githubusercontent.com/ngmansion/FE8N/master/Engine%20Hacks/_N/_Skills/nagi/README.txt
 </details>
