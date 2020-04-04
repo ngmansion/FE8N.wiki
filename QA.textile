@@ -4,7 +4,7 @@
 
 <details><summary>**遠距離反撃武器を作る**</summary>
 "こちら":https://raw.githubusercontent.com/ngmansion/FE8N/master/Engine%20Hacks/_N/_Skills/nagi/README.txt
-GBA-FEは、手斧という特殊処理の塊の所為で謎サンダー再現も難しいです。
+GBA-FEは、手斧という特殊処理の障害があるので、武器スキル以外にするのが難しいですね。
 </details>
 
 <details><summary>**複合スキルを作りたい**</summary>
