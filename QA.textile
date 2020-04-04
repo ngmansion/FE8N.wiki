@@ -1,3 +1,9 @@
+<details><summary>**武器レベルS時のボーナスを変える**</summary>
+Engine Hacks／_N／_calcN／weapon_bonusN／
+_config.txt
+を変更することで変えられる
+</details>
+
 <details><summary>**レベル21で自動習得するスキルを設定する**</summary>
 !https://i.imgur.com/ojJrSTf.png!
 </details>
