@@ -8,11 +8,6 @@ _config.txt
 !https://i.imgur.com/ojJrSTf.png!
 </details>
 
-<details><summary>**遠距離反撃武器を作る**</summary>
-"こちら":https://raw.githubusercontent.com/ngmansion/FE8N/master/Engine%20Hacks/_N/_Skills/nagi/README.txt
-GBA-FEは、手斧という特殊処理の障害があるので、武器スキル以外にするのが難しいですね。
-</details>
-
 <details><summary>**複合スキルを作りたい**</summary>
 ※混乱しない為には、10進数と16進数が理解が必要です
 
