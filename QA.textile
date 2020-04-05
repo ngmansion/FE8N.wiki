@@ -1,7 +1,7 @@
 <details><summary>**遠距離反撃系の設定を変える**</summary>
 Engine Hacks／_N／_Skills／nagi／
 _config.txt
-遠距離反撃は、適当に設定すると戦闘アニメがフリーズするので、
+遠距離反撃は、適当に設定すると戦闘アニメでフリーズするので、
 色々と考えて設定してください
 </details>
 
