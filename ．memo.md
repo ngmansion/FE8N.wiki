@@ -109,12 +109,10 @@ WORK_MEMORY
 0203AE40 skill animation u8
 0203AE50- ex_skill work_mem 176バイト
 
-0203AF00 - CombatSelector
+0203AF00 - WAR_CONFIG
+0203AF10 - UNIT_WINDOW_CACHE
 
-0203B000 - danger cache
-+0xd0 = UnitWindow
-+0xd4 = FatigueFlag
-
-0203B100 - free
+0203B000 - ???????
+0x0203CFC0 - DANGER_MODE_WORK_MEM
 
 ```
