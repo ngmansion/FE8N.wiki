@@ -1,3 +1,13 @@
+<details><summary>**ベルサガのランス風の武器を作る(威力も変える)**</summary>
+アイテム効果のIDを、configファイルで設定された値にすると、作れます。
+configファイルで威力の増加倍率も変えられます。
+
+configファイルは以下に置かれています。
+
+Engine Hacks／_N／_Skills／battle／
+_config.txt
+</details>
+
 <details><summary>**遠距離反撃系の設定を変える**</summary>
 Engine Hacks／_N／_Skills／nagi／
 _config.txt
