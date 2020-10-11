@@ -129,6 +129,5 @@
 * Onmi – Skill Icon  
 * stein – 太陽パッチ、カリスマ等
 * ケンプフ – 弓アサシン、スキルアイコン  
-* 緑パッチ – スキルアイコン、指揮パッチ  
-
-
+* 緑パッチ – スキルアイコン、指揮パッチ 
+* FireEmblemUniverse/SkillSystem_FE8
