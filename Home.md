@@ -5,7 +5,7 @@
  [コンパイラ](https://github.com/ngmansion/FE8N/releases/download/20191001/devkitarm.compiler.7z) ・ [EA](https://github.com/ngmansion/FE8N/releases/download/20191001/Event.Assembler.V11.1.7z)
 
 ## スクリーンショット
-![安心安全のUI](https://i.imgur.com/a8WTBN8.png)  ![トライアングルが出しやすい](https://i.imgur.com/LeyZmyd.png)  ![スキル搭載](https://i.imgur.com/DS9yIvJ.png) ![戦技システム](https://i.imgur.com/U6TsSkC.png)
+![トライアングルが出しやすい](https://i.imgur.com/LeyZmyd.png)  ![スキル搭載](https://i.imgur.com/DS9yIvJ.png)
 
 ## 概要
  * ストーリー、マップ、キャラクター、いずれも変わっていません。
