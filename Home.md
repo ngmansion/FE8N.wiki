@@ -1,6 +1,6 @@
  [bpsパッチ](https://github.com/ngmansion/FE8N/releases/)と[パッチツール](https://hack64.net/tools/patcher.php)
  
- [バグ報告・要望等](https://github.com/ngmansion/FE8N/issues)
+ [バグ報告・要望等](https://github.com/ngmansion/FE8N/discussions)
 
  [コンパイラ](https://github.com/ngmansion/FE8N/releases/download/20191001/devkitarm.compiler.7z) ・ [EA](https://github.com/ngmansion/FE8N/releases/download/20191001/Event.Assembler.V11.1.7z)
 
