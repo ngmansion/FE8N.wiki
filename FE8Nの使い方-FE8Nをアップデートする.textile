@@ -11,10 +11,10 @@ FE8Nは不定期に "アップデート":https://github.com/ngmansion/FE8N/relea
 <h1>アップデートに失敗した時</h1>
 merge中にconflict（コンフリクト、衝突の意味）が発生したと思われます
 
-解決としては
+解決策としては
 ・諦めてremote(= origin)の状態で上書きする
 ・がんばる
-になります。
+の二択になります。
 
 conflictに関しては改造FE関係なくgitなら普遍的にあり得る現象なので、
 解決方法は、GithubDesktopの解説サイト（もしくはgitの解説サイト）に任せます
