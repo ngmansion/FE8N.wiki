@@ -1,0 +1,17 @@
+<h1>bpsパッチをFE8.gbaにあてる</h1>
+
+パッチをあてる方法は改造FEに関係なくハックロム共通なので、ここでは詳細を割愛します
+以下が分かれば問題ないと思われます
+
+* "bpsパッチ":https://github.com/ngmansion/FE8N/releases/
+* "パッチツール":https://hack64.net/tools/patcher.php
+
+<h1>遊ぶ or 改造する</h1>
+遊びたいだけなら以上で完了です
+出来たFE8N.gbaをエミュレータで起動してください
+
+改造したい人は
+次[[EAでFE8Nをビルド|FE8Nの使い方-EAでFE8Nをビルド]]へ進んだり、
+FE8N.gbaを"FE Builder":https://github.com/FEBuilderGBA/FEBuilderGBA/releases/で改造したりすると良いです
+
+ただしFE Builderは一部の機能がFE8Nと干渉したり、最悪壊れたりするので、気を付けてください
