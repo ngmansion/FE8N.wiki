@@ -1,6 +1,6 @@
  [バグ報告・要望等](https://github.com/ngmansion/FE8N/discussions)
 
-[[FE8Nの使い方（改造する人向け）|FE8Nの使い方]]
+[[FE8Nの使い方|FE8Nの使い方]]
 
 ## スクリーンショット
 ![トライアングルが出しやすい](https://i.imgur.com/LeyZmyd.png)  ![スキル搭載](https://i.imgur.com/DS9yIvJ.png)
