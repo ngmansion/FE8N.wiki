@@ -11,7 +11,11 @@
 出来たFE8N.gbaをエミュレータで起動してください
 
 改造したい人は
-次[[EAでFE8Nをビルド|FE8Nの使い方-EAでFE8Nをビルド]]へ進んだり、
-FE8N.gbaを"FE Builder":https://github.com/FEBuilderGBA/FEBuilderGBA/releases/で改造したりすると良いです
+次の工程（[[EAでFE8Nをビルド|FE8Nの使い方-EAでFE8Nをビルド]]）へ進んだり、
+FE8N.gbaを "FE Builder":https://github.com/FEBuilderGBA/FEBuilderGBA/releases/ で改造したりすると良いです
 
 ただしFE Builderは一部の機能がFE8Nと干渉したり、最悪壊れたりするので、気を付けてください
+
+***
+
+戻る（[[FE8Nの使い方|FE8Nの使い方]]）
