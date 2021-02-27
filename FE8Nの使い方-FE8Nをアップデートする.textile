@@ -1,4 +1,9 @@
 FE8Nは不定期にアップデートが行われます
-中にはバグ修正のような重要なアップデートもあるので、豆に更新が必要です
+中にはバグ修正のような重要なアップデートもあるので、まめに更新が必要です
 
+<h1>GithubDesktopでアップデートする</h1>
 !https://i.imgur.com/K1Oy5K5.png!
+
+<h3>EventAssemblerでFE8Nをビルドする</h3>
+
+[[前|FE8Nの使い方-EAでFE8Nをビルド#eventassemblerでfe8nをリビルドする]]と同じです
