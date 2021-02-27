@@ -37,3 +37,7 @@ FE Builderで調べれば、分かると思います。
 <h3>EventAssemblerでFE8Nをビルドする</h3>
 
 [[前|FE8Nの使い方-EAでFE8Nをビルド#eventassemblerでfe8nをリビルドする]]と同じです
+
+***
+
+戻る（[[FE8Nの使い方|FE8Nの使い方]]）
