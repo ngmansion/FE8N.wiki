@@ -1,4 +1,4 @@
-FE8Nは不定期にアップデートが行われます
+FE8Nは不定期に "アップデート":https://github.com/ngmansion/FE8N/releases/ が行われます
 中にはバグ修正のような重要なアップデートもあるので、まめに更新が必要です
 
 <h1>GithubDesktopでアップデートする</h1>
