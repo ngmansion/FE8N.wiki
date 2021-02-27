@@ -2,7 +2,7 @@
  
  [バグ報告・要望等](https://github.com/ngmansion/FE8N/discussions)
 
- [コンパイラ](https://github.com/ngmansion/FE8N/releases/download/20191001/devkitarm.compiler.7z) ・ [EA](https://github.com/ngmansion/FE8N/releases/download/20191001/Event.Assembler.V11.1.7z)
+[[FE8Nの使い方（改造する人向け）|FE8Nの使い方]]
 
 ## スクリーンショット
 ![トライアングルが出しやすい](https://i.imgur.com/LeyZmyd.png)  ![スキル搭載](https://i.imgur.com/DS9yIvJ.png)
