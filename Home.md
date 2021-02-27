@@ -1,5 +1,3 @@
- [bpsパッチ](https://github.com/ngmansion/FE8N/releases/)と[パッチツール](https://hack64.net/tools/patcher.php)
- 
  [バグ報告・要望等](https://github.com/ngmansion/FE8N/discussions)
 
 [[FE8Nの使い方（改造する人向け）|FE8Nの使い方]]
