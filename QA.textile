@@ -1,3 +1,10 @@
+<details><summary>**ユニットスキル3の有効化条件を変える**</summary>
+
+以下のファイルを編集することで可能です。
+／Engine Hacks／_N／Skills／_common／_config.txt
+
+</details>
+
 <details><summary>**狂嵐を弱体化する**</summary>
 狂嵐は、攻撃が命中する限り無制限に再行動できる戦技ですが、
 この再行動仕様を、疾風迅雷と同等に弱体化させられます。
