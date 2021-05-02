@@ -13,7 +13,7 @@ merge中にconflict（コンフリクト、衝突の意味）が発生したと�
 
 解決策としては
 ・諦めてremote(= origin)の状態で上書きする
-・conflictを解消させてからmergeする
+・conflictを解消作業を行う（その後、mergeする）
 の二択になります。
 
 conflictの解消に関しては改造FE関係なくgitなら普遍的にあり得る現象なので、
