@@ -43,8 +43,6 @@ FE Builderで調べれば、分かると思います。
 
 !https://i.imgur.com/7sj6mkN.png!
 
-!https://i.imgur.com/XReUQrw.png!
-
 <h3>EventAssemblerでFE8Nをビルドする</h3>
 
 [[前|FE8Nの使い方-EAでFE8Nをビルド#eventassemblerでfe8nをリビルドする]]と同じです
