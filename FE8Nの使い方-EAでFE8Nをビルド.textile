@@ -1,26 +1,44 @@
-<h1>GithubDesktopでソースコードをダウンロードする</h1>
+<h1>Git補助ツールでソースコードをダウンロードする</h1>
 ソースコードのダウンロードだけならブラウザで十分ですが、
-GithubDesktopを使うと以下の利点があります
+Git補助ツールを使うと以下の利点があります
 ・自分がどの設定を変更したか？が分かりやすくなる
 ・アップデートのダウンロードがしやすくなる
 
 なお類似機能のツールには、
-GitKrakenとかSourceTreeとかTortoiseGitとかがあります。
-Github使ってるので、GithubDesktopを紹介します。
+GitKrakenとかSourceTreeとかGithubDesktopとかがあります。
+昨今はクロスプラットフォームで作られているソフトが多く、Windowsで使う分には使いにくいものが多いので、
+Windows特化したTortoiseGitを紹介します。
 
-<h3>GithubDesktopをダウンロードする</h3>
-"https://desktop.github.com":https://desktop.github.com
+<h3>Gitを導入する</h3>
+GitとはToritoiseGitのパーツだと思ってください
 
-<h3>GithubDesktopの初期設定をする</h3>
-!https://i.imgur.com/B93trPC.png!
+"https://gitforwindows.org":https://gitforwindows.org
 
-!https://i.imgur.com/DWl9caf.png!
+Gitはインストールの設定を色々変えられます。
+何を選んでも致命的にはならないと思いますが、
+以下におススメの設定を紹介します(何も紹介してない所はそのままでいいと思います)
 
-!https://i.imgur.com/iyIizg6.png!
+▼コンポーネントは、最小限にします
+!https://i.imgur.com/W2rkbi1.png!
 
-!https://i.imgur.com/VHT2yDw.png!
+▼デフォルトテキストエディタは使わないので、これでいいです
+!https://i.imgur.com/W2rkbi1.png!
 
-!https://i.imgur.com/92ZNAUc.png!
+▼コマンドプロンプトからGit使う？(意訳)使う予定有りません
+!https://i.imgur.com/WrteVzJ.png!
+
+▼拘りが無ければ一番下を選びましょう
+!https://i.imgur.com/qbYap4a.png!
+
+<h3>TortoiseGitを導入する</h3>
+
+以下でダウンロードできます
+https://tortoisegit.org/download/:https://tortoisegit.org/download/
+
+基本的に
+「Run first start wizard」のチェックを外して「Finish」をクリック
+
+なおコミット(アップロード)機能を使う場合は他にもすべき事はありますが、しないなら不要です。
 
 <h3>ダウンロード完了。以下からダウンロード先のフォルダを確認できます</h3>
 !https://i.imgur.com/EA3lNLq.png!
