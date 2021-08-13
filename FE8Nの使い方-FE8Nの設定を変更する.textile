@@ -2,11 +2,22 @@
 以下は、適当な例を紹介します
 <h1>例①敵将ランダムスキル有効化</h1>
 
-!https://i.imgur.com/qwBImVI.png!
+▼EA.eventを適当なテキストエディタで開いてください
+!https://i.imgur.com/e6OU1Fg.png!
 
 !https://i.imgur.com/Ts2P02d.png!
 
-!https://i.imgur.com/AHQ0ryi.png!
+▼ファイルに赤の！がついてたらOKです(環境によってはないかもしれませんが)
+!https://i.imgur.com/HpxdPtM.png!
+
+▼念のためEA.eventを右クリックして、Diffを選択します
+!https://i.imgur.com/Fjln89u.png!
+
+▼何をデフォルトから変えたのかが詳細に分かります
+!https://i.imgur.com/jsrm2Ee.png!
+
+▼(おまけ)変更を戻したい時はrevertで出来ます
+!https://i.imgur.com/9UDatio.png!
 
 <h3>EventAssemblerでFE8Nをビルドする</h3>
 
