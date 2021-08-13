@@ -35,16 +35,30 @@ Gitはインストールの設定を色々変えられます。
 以下でダウンロードできます
 https://tortoisegit.org/download/:https://tortoisegit.org/download/
 
-基本的に
-「Run first start wizard」のチェックを外して「Finish」をクリック
+Gitとは異なり、インストールは適当に済ませて良いです。
 
+▼「Run first start wizard」のチェックを外します
+!https://i.imgur.com/LwCgxi2.png!
+
+これで設定完了です。
 なおコミット(アップロード)機能を使う場合は他にもすべき事はありますが、しないなら不要です。
 
-<h3>ダウンロード完了。以下からダウンロード先のフォルダを確認できます</h3>
-!https://i.imgur.com/EA3lNLq.png!
+<h3>TortoiseGitでFE8Nをダウンロード</h3>
 
+導入が完了したら、右クリックしてください
+何か増えていたら成功ですので次へ進みましょう
+
+▼Clone(ダウンロードみたいなもの)を選びます
+!https://i.imgur.com/ljPzMYd.png!
+
+https://github.com/ngmansion/FE8N.git
+
+▼URLにFE8Nのアドレスを入れてOK選択します
+!https://i.imgur.com/DxnpR9o.png!
+
+▼ダウンロード完了※フォルダの構成は変わるかもしれません
 !https://i.imgur.com/Lipnlgf.png!
-※フォルダの構成は変わるかもしれません
+
 
 <h1>EventAssemblerでFE8Nをリビルドする</h1>
 EventAssemblerは、FE8NのソースコードをFE8N.gbaに反映するツールです
