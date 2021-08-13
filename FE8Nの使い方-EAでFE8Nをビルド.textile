@@ -22,7 +22,7 @@ Gitはインストールの設定を色々変えられます。
 !https://i.imgur.com/W2rkbi1.png!
 
 ▼デフォルトテキストエディタは使わないので、これでいいです
-!https://i.imgur.com/W2rkbi1.png!
+!https://i.imgur.com/QWZGuPx.png!
 
 ▼コマンドプロンプトからGit使う？(意訳)使う予定有りません
 !https://i.imgur.com/WrteVzJ.png!
