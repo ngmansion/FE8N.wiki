@@ -2,7 +2,8 @@ FE8Nは不定期に "アップデート":https://github.com/ngmansion/FE8N/relea
 中にはバグ修正のような重要なアップデートもあるので、まめに更新が必要です
 
 <h1>GithubDesktopでアップデートする</h1>
-!https://i.imgur.com/K1Oy5K5.png!
+▼アップデートはPullで出来ます
+!https://i.imgur.com/36u4A1H.png!
 
 <h3>EventAssemblerでFE8Nをビルドする</h3>
 
