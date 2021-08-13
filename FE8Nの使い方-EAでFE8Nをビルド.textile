@@ -9,7 +9,7 @@ GitKrakenとかSourceTreeとかGithubDesktopとかがあります。
 昨今はクロスプラットフォームで作られているソフトが多く、Windowsで使う分には使いにくいものが多いので、
 Windows特化したTortoiseGitを紹介します。
 
-<h3>Gitを導入する</h3>
+<h2>Gitを導入する</h2>
 GitとはToritoiseGitのパーツだと思ってください
 
 "https://gitforwindows.org":https://gitforwindows.org
@@ -30,7 +30,7 @@ Gitはインストールの設定を色々変えられます。
 ▼拘りが無ければ一番下を選びましょう
 !https://i.imgur.com/qbYap4a.png!
 
-<h3>TortoiseGitを導入する</h3>
+<h2>TortoiseGitを導入する</h2>
 
 以下でダウンロードできます
 https://tortoisegit.org/download/:https://tortoisegit.org/download/
@@ -43,7 +43,7 @@ Gitとは異なり、インストールは適当に済ませて良いです。
 これで設定完了です。
 なおコミット(アップロード)機能を使う場合は他にもすべき事はありますが、しないなら不要です。
 
-<h3>TortoiseGitでFE8Nをダウンロード</h3>
+<h2>TortoiseGitでFE8Nをダウンロード</h2>
 
 導入が完了したら、右クリックしてください
 何か増えていたら成功ですので次へ進みましょう
@@ -64,15 +64,15 @@ https://github.com/ngmansion/FE8N.git
 EventAssemblerは、FE8NのソースコードをFE8N.gbaに反映するツールです
 さっきCloneしたコードを(とりあえず何も変えずに)お試しでFE8Nに反映してみます
 
-<h3>EventAssemblerをダウンロードする</h3>
+<h2>EventAssemblerをダウンロードする</h2>
 "https://github.com/ngmansion/FE8N/releases/download/20191001/Event.Assembler.V11.1.7z":https://github.com/ngmansion/FE8N/releases/download/20191001/Event.Assembler.V11.1.7z
 
-<h3>EventAssemblerでFE8Nをビルドする</h3>
+<h2>EventAssemblerでFE8Nをビルドする</h2>
 !https://i.imgur.com/7eEu7J1.png!
 
 !https://i.imgur.com/JClU1KV.png!
 
-<h3>FE8N.gbaを起動して、フリーズしないか確認する</h3>
+<h2>FE8N.gbaを起動して、フリーズしないか確認する</h2>
 !https://i.imgur.com/o9TDkpK.png!
 
 敵を攻撃してフリーズしないかまで見た方が安全です。
