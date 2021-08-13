@@ -33,7 +33,7 @@ Gitはインストールの設定を色々変えられます。
 <h2>TortoiseGitを導入する</h2>
 
 以下でダウンロードできます
-https://tortoisegit.org/download/:https://tortoisegit.org/download/
+"https://tortoisegit.org/download/":https://tortoisegit.org/download/
 
 Gitとは異なり、インストールは適当に済ませて良いです。
 
