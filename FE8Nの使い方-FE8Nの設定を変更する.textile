@@ -49,6 +49,7 @@ FE Builderで調べれば、分かると思います。
 
 <h1>魔力分離パッチ有効化</h1>
 
+*※魔力分離パッチは、パッチを当てた後にパッチ前に戻す事を想定した作りになってないので注意してください(要は戻せないと思ってください)*
 ▼FE8N\Engine Hacks\_MasterHackInstaller.txtを適当なテキストエディタで開いてください
 !https://i.imgur.com/dclp350.png!
 
