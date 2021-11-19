@@ -54,6 +54,7 @@ FE Builderで調べれば、分かると思います。
 
 ▼以下の部分のコメントアウト(//)を削除して保存します
 !https://i.imgur.com/u0bIc3C.png!
+▲左が変更前、右が変更後です
 
 <h3>EventAssemblerでFE8Nをビルドする</h3>
 
