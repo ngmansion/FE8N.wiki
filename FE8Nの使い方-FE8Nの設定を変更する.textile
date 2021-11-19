@@ -1,6 +1,6 @@
 何を変えられるのか？は色々ありますが、一部は[[QA|QA]]で紹介されています。
 以下は、適当な例を紹介します
-<h1>例①敵将ランダムスキル有効化</h1>
+<h1>敵将ランダムスキル有効化</h1>
 
 ▼EA.eventを適当なテキストエディタで開いてください
 !https://i.imgur.com/e6OU1Fg.png!
@@ -23,7 +23,7 @@
 
 [[前|FE8Nの使い方-EAでFE8Nをビルド#eventassemblerでfe8nをリビルドする]]と同じです
 
-<h1>例②兵種:戦士に鬼神の一撃スキルをつける</h1>
+<h1>兵種:戦士に鬼神の一撃スキルをつける</h1>
 
 <h3>戦士のIDを調べる</h3>
 0x3Fです。
@@ -42,6 +42,18 @@ FE Builderで調べれば、分かると思います。
 !https://i.imgur.com/nFubDkM.png!
 
 !https://i.imgur.com/7sj6mkN.png!
+
+<h3>EventAssemblerでFE8Nをビルドする</h3>
+
+[[前|FE8Nの使い方-EAでFE8Nをビルド#eventassemblerでfe8nをリビルドする]]と同じです
+
+<h1>魔力分離パッチ有効化</h1>
+
+▼FE8N\Engine Hacks\_MasterHackInstaller.txtを適当なテキストエディタで開いてください
+!https://i.imgur.com/dclp350.png!
+
+▼以下の部分のコメントアウト(//)を削除して保存します
+!https://i.imgur.com/u0bIc3C.png!
 
 <h3>EventAssemblerでFE8Nをビルドする</h3>
 
